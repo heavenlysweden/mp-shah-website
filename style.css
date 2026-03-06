@@ -1,0 +1,175 @@
+*{margin:0;padding:0;box-sizing:border-box;font-family:Segoe UI,sans-serif;}
+
+body{background:skyblue;color:#333;}
+
+/* HEADER */
+header{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:15px 50px;
+background:#004e92;
+color:orange;
+}
+
+.logo h1{font-size:22px;}
+.logo span{font-size:13px;}
+
+nav a{
+color:white;
+margin:0 10px;
+text-decoration:none;
+font-size:14px;
+}
+
+.btn-primary{
+background:#00a8e8;
+border:none;
+padding:8px 18px;
+color:white;
+border-radius:20px;
+cursor:pointer;
+}
+
+.btn-secondary{
+background:green;
+color:#004e92;
+padding:10px 20px;
+border:none;
+border-radius:20px;
+cursor:pointer;
+}
+
+/* HERO */
+.hero{
+position:relative;
+height:80vh;
+background:url('https://images.unsplash.com/photo-1586773860418-d37222d8fce3')
+center/cover no-repeat;
+display:flex;
+align-items:center;
+justify-content:center;
+}
+
+.hero-content{
+background:rgba(0,0,0,0.6);
+color:white;
+padding:40px;
+text-align:center;
+border-radius:10px;
+max-width:700px;
+}
+
+.slide{
+position:absolute;
+top:50%;
+transform:translateY(-50%);
+background:pink;
+border:none;
+padding:10px;
+cursor:pointer;
+}
+.prev{left:15px;}
+.next{right:15px;}
+
+/* QUICK ACTION */
+.quick-actions{
+display:flex;
+justify-content:center;
+gap:40px;
+padding:50px;
+background:white;
+}
+
+.card{
+background:#eef4fb;
+padding:30px;
+border-radius:10px;
+text-align:center;
+width:220px;
+}
+
+.card i{font-size:30px;margin-bottom:10px;color:#004e92;}
+
+/* SECTIONS */
+section{padding:60px 50px;text-align:center;}
+
+.service-grid,
+.value-grid,
+.contact-grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+gap:15px;
+margin-top:20px;
+}
+
+.service-grid div,
+.value-grid div,
+.contact-grid div{
+background:white;
+padding:15px;
+border-radius:8px;
+}
+
+/* FOOTER */
+footer{
+background:#002b50;
+color:white;
+padding:30px;
+text-align:center;
+}
+.footer-icons i{margin:10px;}
+h1{
+  background:purple;
+}
+h1:hover{
+  color:green;
+}
+span{
+  background:red;
+}
+span:hover{
+  color:white;
+}
+nav :hover{
+  color:orange; 
+}
+.btn-primary:hover{
+  color:orange
+}
+.btn-secondary:hover{
+  color:orange
+}
+h2:hover{
+  color:orange 
+}
+p:hover{
+  color:purple 
+}
+.card:hover{
+  color:#5e1914
+}
+.card{
+  background:violet
+}
+h3:hover{
+  color:yellow
+}
+h4:hover{
+  color:blue;
+}
+.service-grid{
+  background:green
+}
+.service-grid :hover{
+  color:violet;
+}
+.value-grid{
+  background:red;
+}
+.value-grid :hover{
+  color:green
+}
+.contact-grid{
+  background:orange 
+}
